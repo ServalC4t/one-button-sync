@@ -1,5 +1,7 @@
 # ワンボタン音ズレ修理 (one-button-sync)
 
+[![PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/ServalC4t)
+
 2PC配信(ゲームPC → キャプチャーボード → 配信PC)の音ズレを直す、OBS Studio 用の音声フィルタです。
 ゲームPCでテスト動画を流すと、映像の光と曲のずれを測り、ゲーム音の音源の「同期オフセット」を書き換えます。
 
@@ -59,6 +61,12 @@ Visual Studio 2022 (C++)、インストール済みの OBS Studio、同じバー
 | `tools/make_reference.cpp` | `src/reference.h` を作る |
 | `tools/test_match.cpp` | 照合のシミュレーションテスト |
 | `tools/analyze.cpp` | 録画ファイルのずれを解析する |
+
+## 支援 / Support
+
+役に立ったら、開発の支援をご検討ください。 / If you find this useful, please consider supporting the development!
+
+[![PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/ServalC4t)
 
 ## ライセンス
 
